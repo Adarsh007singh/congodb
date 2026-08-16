@@ -1,0 +1,25 @@
+# Wexa AI assignment checklist
+
+- [x] Graph-backed application idea chosen
+- [x] Labeled nodes, typed relationships and properties
+- [x] Data model diagram documented in README
+- [x] Realistic seed data and seed script
+- [x] Multi-hop traversal (2+ hops)
+- [x] Graph-native neighbourhood scoring query
+- [x] Parameterised Cypher via official Neo4j driver
+- [x] Functional web UI
+- [x] Loading state
+- [x] Empty state
+- [x] Error/retry state
+- [x] Credentials loaded from environment variables
+- [x] Graceful database-unreachable handling
+- [x] Clear project structure
+- [x] Setup/run instructions
+- [x] Main queries explained
+- [ ] Add live CognoDB credentials locally and run `npm run seed`
+- [ ] Capture two real UI screenshots after connecting to CognoDB
+- [ ] Deploy frontend + backend
+- [ ] Add hosted demo URL to README
+- [ ] Record short screen recording
+- [ ] Push repository to GitHub
+- [ ] Submit repository/demo links to Wexa AI
